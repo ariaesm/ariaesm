@@ -7,7 +7,7 @@
 </a>
 
 <p align="center">
-  <a href="https://techvibe.ir"><img src="https://img.shields.io/badge/Website-techvibe.ir-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://techvibe.ir"> <img src="https://img.shields.io/badge/Website-techvibe.ir-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
   <a href="https://ariaesm.github.io"><img src="https://img.shields.io/badge/Portfolio-ariaesm.github.io-0F172A?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/aria-esmaeilzadeh/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <img src="https://komarev.com/ghpvc/?username=ariaesm&color=6366f1&style=for-the-badge&label=VIEWS" alt="Profile Views" />
