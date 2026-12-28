@@ -22,6 +22,12 @@
 | Project | Description | Stack |
 | :--- | :--- | :--- |
 | [**persian-llm-benchmark**](https://github.com/ariaesm/persian-llm-benchmark) | Academic evaluation suite for testing reasoning, domain knowledge, and factual consistency in Persian LLMs | Python · LLM Eval · Benchmark |
+| [**persian-mcp-server**](https://github.com/ariaesm/persian-mcp-server) | Zero-dependency MCP server for Jalali dates, Iranian ID/IBAN validation, Toman/Rial, and Persian normalization | Python · MCP · AI Agents |
+| [**tailwind-rtl-audit**](https://github.com/ariaesm/tailwind-rtl-audit) | Zero-dependency CLI to detect and auto-fix physical Tailwind classes to RTL-safe logical equivalents | Node.js · Tailwind · RTL |
+| [**chunkflow-rag**](https://github.com/ariaesm/chunkflow-rag) | Markdown-aware, English/Persian document chunker with overlap and deterministic JSONL export for RAG | Python · RAG · NLP |
+| [**llm-cost-guard**](https://github.com/ariaesm/llm-cost-guard) | FinOps CLI & library to estimate LLM token costs (script-aware), compare models, and enforce budget caps | Python · FinOps · LLM Ops |
+| [**env-audit-cli**](https://github.com/ariaesm/env-audit-cli) | Zero-dependency CLI to catch `.env` drift, missing variables in code, and accidental secret leaks | Python · DevSecOps · CI/CD |
+| [**portfolio-risk-cli**](https://github.com/ariaesm/portfolio-risk-cli) | Quantitative risk analytics CLI: Sharpe, Sortino, Max Drawdown, Historical VaR/CVaR, and Profit Factor | Python · Quant · Risk |
 | [**react-jalali-datepicker**](https://github.com/ariaesm/react-jalali-datepicker) | Modern, accessible, zero-dependency Jalali (Shamsi) Date & Range Picker for React 19, Next.js 15, and Tailwind CSS | React 19 · Next.js 15 · Tailwind |
 | [**react-persian-masked-input**](https://github.com/ariaesm/react-persian-masked-input) | Accessible, zero-dependency masked input components for Currency (Toman/Rial), Bank Cards, and Mobile | React 19 · Next.js 15 · TypeScript |
 | [**next-persian-seo**](https://github.com/ariaesm/next-persian-seo) | Type-safe JSON-LD structured data and SEO meta generator for Next.js 15, React 19, and the Persian web | Next.js 15 · Schema.org · SEO |
