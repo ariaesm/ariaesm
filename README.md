@@ -28,6 +28,11 @@
 | [**llm-cost-guard**](https://github.com/ariaesm/llm-cost-guard) | FinOps CLI & library to estimate LLM token costs (script-aware), compare models, and enforce budget caps | Python · FinOps · LLM Ops |
 | [**env-audit-cli**](https://github.com/ariaesm/env-audit-cli) | Zero-dependency CLI to catch `.env` drift, missing variables in code, and accidental secret leaks | Python · DevSecOps · CI/CD |
 | [**portfolio-risk-cli**](https://github.com/ariaesm/portfolio-risk-cli) | Quantitative risk analytics CLI: Sharpe, Sortino, Max Drawdown, Historical VaR/CVaR, and Profit Factor | Python · Quant · Risk |
+| [**smart-retry-py**](https://github.com/ariaesm/smart-retry-py) | Zero-dependency sync & async retry decorator with exponential backoff, jitter, hooks, and circuit breaker | Python · Resilience · Async |
+| [**webhook-sig-kit**](https://github.com/ariaesm/webhook-sig-kit) | Zero-dependency HMAC-SHA256 webhook signer & verifier with replay defense and secret rotation | Python · Security · API |
+| [**cron-explain-cli**](https://github.com/ariaesm/cron-explain-cli) | 5-field cron expression validator, human-readable explainer, and upcoming run-time calculator | Python · DevOps · CLI |
+| [**json-schema-lite**](https://github.com/ariaesm/json-schema-lite) | Tiny zero-dependency runtime JSON validator with nested rules and clear path-level errors | Node.js · ESM · Validation |
+| [**persian-slug-js**](https://github.com/ariaesm/persian-slug-js) | Unicode & Finglish URL slug generator for Persian, Arabic, and mixed titles with ZWNJ normalization | Node.js · Persian · SEO |
 | [**react-jalali-datepicker**](https://github.com/ariaesm/react-jalali-datepicker) | Modern, accessible, zero-dependency Jalali (Shamsi) Date & Range Picker for React 19, Next.js 15, and Tailwind CSS | React 19 · Next.js 15 · Tailwind |
 | [**react-persian-masked-input**](https://github.com/ariaesm/react-persian-masked-input) | Accessible, zero-dependency masked input components for Currency (Toman/Rial), Bank Cards, and Mobile | React 19 · Next.js 15 · TypeScript |
 | [**next-persian-seo**](https://github.com/ariaesm/next-persian-seo) | Type-safe JSON-LD structured data and SEO meta generator for Next.js 15, React 19, and the Persian web | Next.js 15 · Schema.org · SEO |
