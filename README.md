@@ -33,6 +33,11 @@
 | [**cron-explain-cli**](https://github.com/ariaesm/cron-explain-cli) | 5-field cron expression validator, human-readable explainer, and upcoming run-time calculator | Python · DevOps · CLI |
 | [**json-schema-lite**](https://github.com/ariaesm/json-schema-lite) | Tiny zero-dependency runtime JSON validator with nested rules and clear path-level errors | Node.js · ESM · Validation |
 | [**persian-slug-js**](https://github.com/ariaesm/persian-slug-js) | Unicode & Finglish URL slug generator for Persian, Arabic, and mixed titles with ZWNJ normalization | Node.js · Persian · SEO |
+| [**prompt-diff-cli**](https://github.com/ariaesm/prompt-diff-cli) | Diff LLM prompt versions, track EN/FA token deltas, and catch template placeholder drift in CI | Python · LLM Ops · CLI |
+| [**readme-doctor-cli**](https://github.com/ariaesm/readme-doctor-cli) | Audits repositories for README quality, broken relative links, license, CI, and health score (0–100) | Python · OSS · CLI |
+| [**mcp-sqlite-readonly**](https://github.com/ariaesm/mcp-sqlite-readonly) | Strictly read-only MCP server for safely inspecting schemas and querying SQLite from AI assistants | Python · MCP · SQLite |
+| [**safe-fetch-js**](https://github.com/ariaesm/safe-fetch-js) | Zero-dependency `fetch` wrapper with AbortController timeouts, backoff retries, and JSON helpers | Node.js · HTTP · Resilience |
+| [**iran-bank-card-js**](https://github.com/ariaesm/iran-bank-card-js) | Iranian bank card Luhn validator, Persian/Arabic normalizer, masker, and 23-bank BIN detector | Node.js · Fintech · Persian |
 | [**react-jalali-datepicker**](https://github.com/ariaesm/react-jalali-datepicker) | Modern, accessible, zero-dependency Jalali (Shamsi) Date & Range Picker for React 19, Next.js 15, and Tailwind CSS | React 19 · Next.js 15 · Tailwind |
 | [**react-persian-masked-input**](https://github.com/ariaesm/react-persian-masked-input) | Accessible, zero-dependency masked input components for Currency (Toman/Rial), Bank Cards, and Mobile | React 19 · Next.js 15 · TypeScript |
 | [**next-persian-seo**](https://github.com/ariaesm/next-persian-seo) | Type-safe JSON-LD structured data and SEO meta generator for Next.js 15, React 19, and the Persian web | Next.js 15 · Schema.org · SEO |
