@@ -38,6 +38,11 @@
 | [**mcp-sqlite-readonly**](https://github.com/ariaesm/mcp-sqlite-readonly) | Strictly read-only MCP server for safely inspecting schemas and querying SQLite from AI assistants | Python · MCP · SQLite |
 | [**safe-fetch-js**](https://github.com/ariaesm/safe-fetch-js) | Zero-dependency `fetch` wrapper with AbortController timeouts, backoff retries, and JSON helpers | Node.js · HTTP · Resilience |
 | [**iran-bank-card-js**](https://github.com/ariaesm/iran-bank-card-js) | Iranian bank card Luhn validator, Persian/Arabic normalizer, masker, and 23-bank BIN detector | Node.js · Fintech · Persian |
+| [**persian-date-js**](https://github.com/ariaesm/persian-date-js) | Tiny zero-dependency Jalali (Shamsi) ↔ Gregorian converter, leap year checker, formatter, and date math | Node.js · Jalali · Persian |
+| [**iran-iban-js**](https://github.com/ariaesm/iran-iban-js) | Zero-dependency Iranian Sheba (IBAN) ISO 13616 mod-97 validator, formatter, and 25-bank detector | Node.js · Fintech · IBAN |
+| [**log-masker-py**](https://github.com/ariaesm/log-masker-py) | Zero-dependency PII & secret redactor for application logs and LLM prompts with `logging.Filter` | Python · Security · Privacy |
+| [**csv-profile-cli**](https://github.com/ariaesm/csv-profile-cli) | Instant CSV profiler: type inference, missing counts, stats, JSON and Markdown summary reports | Python · Data · CLI |
+| [**markdown-toc-cli**](https://github.com/ariaesm/markdown-toc-cli) | GitHub-compatible Markdown Table of Contents generator & CI checker supporting EN/FA Unicode headings | Python · Docs · CLI |
 | [**react-jalali-datepicker**](https://github.com/ariaesm/react-jalali-datepicker) | Modern, accessible, zero-dependency Jalali (Shamsi) Date & Range Picker for React 19, Next.js 15, and Tailwind CSS | React 19 · Next.js 15 · Tailwind |
 | [**react-persian-masked-input**](https://github.com/ariaesm/react-persian-masked-input) | Accessible, zero-dependency masked input components for Currency (Toman/Rial), Bank Cards, and Mobile | React 19 · Next.js 15 · TypeScript |
 | [**next-persian-seo**](https://github.com/ariaesm/next-persian-seo) | Type-safe JSON-LD structured data and SEO meta generator for Next.js 15, React 19, and the Persian web | Next.js 15 · Schema.org · SEO |
